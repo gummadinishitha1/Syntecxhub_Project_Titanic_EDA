@@ -1,0 +1,6 @@
+
+1. Female passengers had a higher survival rate than males.
+2. First-class passengers survived more often than lower classes.
+3. Younger passengers showed better survival chances.
+4. Missing values were mainly found in Age and Cabin columns.
+5. Passenger class and gender strongly influenced survival outcomes.
